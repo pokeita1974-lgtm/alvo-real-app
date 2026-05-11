@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #111;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+.logo {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.topo p {
+  margin: 6px 0 0;
+  color: #666;
+}
+
+.menu {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+.menu button,
+.principal {
+  background: #111;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: bold;
+}
+
+.secundario {
+  background: #e5e7eb;
+  color: #111;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 22px;
+}
+
+.card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.07);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.item {
+  width: 100%;
+  text-align: left;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 14px;
+  border-radius: 16px;
+  margin-bottom: 10px;
+}
+
+.item:hover {
+  background: #f0f0f0;
+}
+
+.fotos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.fotos img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.checkgrupo {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 18px;
+  margin-bottom: 16px;
+  border: 1px solid #eee;
+}
+
+.checkgrupo h4 {
+  margin-bottom: 12px;
+}
+
+.checkgrupo label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.checkgrupo input {
+  width: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+}
+
+td,
+th {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topo {
+    flex-direction: column;
+    text-align: center;
+  }
+}
